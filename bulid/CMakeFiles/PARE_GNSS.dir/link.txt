@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/PARE_GNSS.dir/parme_gnss.cpp.o -o PARE_GNSS  NMEA_GPS_parse/libGNSS.a serial/libserial.a fmt/libfmt.a -lrt -lpthread 

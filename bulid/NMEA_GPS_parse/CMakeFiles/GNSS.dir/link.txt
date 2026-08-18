@@ -1,0 +1,2 @@
+/usr/bin/ar qc libGNSS.a CMakeFiles/GNSS.dir/gngga_parme.cpp.o CMakeFiles/GNSS.dir/gps.c.o
+/usr/bin/ranlib libGNSS.a

@@ -1,0 +1,6 @@
+[submodule "fmt"]
+	path = fmt
+	url = https://gitee.com/cxjiuxiaoxiaotiancai/fmt.git
+[submodule "NMEA_GPS_parse"]
+	path = NMEA_GPS_parse
+	url = https://gitee.com/cxjiuxiaoxiaotiancai/NMEA_GPS_parse.git
